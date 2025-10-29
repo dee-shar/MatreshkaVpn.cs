@@ -21,6 +21,7 @@ namespace MatreshkaVpnApi
             var response = await httpClient.GetAsync($"{apiUrl}/v3/server/?ip=192.168.1.1");
             return await response.Content.ReadAsStringAsync();
         }
+        
         public async Task<string> GetTariff()
         {
             var response = await httpClient.GetAsync($"{apiUrl}/v1/tariff");
